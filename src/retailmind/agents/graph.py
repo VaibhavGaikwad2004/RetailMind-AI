@@ -18,7 +18,7 @@ logger = logging.getLogger(__name__)
 
 class RetailMindGraph:
 
-    def __init__(self):
+    def __init__(self, analytics=None):
 
         self.supervisor = RetailMindSupervisor(analytics=analytics)
         self.analytics_formatter = AnalyticsAssistant
