@@ -1,6 +1,5 @@
 
 import logging
-import os
 from contextlib import asynccontextmanager
 
 from fastapi import FastAPI, HTTPException
@@ -43,23 +42,14 @@ app = FastAPI(
 )
 
 
-# Configure allowed frontend origins.
-cors_origins = os.getenv(
-    "CORS_ORIGINS",
-    "http://localhost:5173,"
-    "http://127.0.0.1:5173,"
-    "https://retail-mind-ai-eight.vercel.app",
-)
-
-allowed_origins = [
-    origin.strip()
-    for origin in cors_origins.split(",")
-    if origin.strip()
-]
-
+# Configure CORS for local development and production frontend.
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=allowed_origins,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "https://retail-mind-ai-eight.vercel.app",
+    ],
     allow_credentials=False,
     allow_methods=["*"],
     allow_headers=["*"],
