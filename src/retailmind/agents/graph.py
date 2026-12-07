@@ -20,19 +20,13 @@ class RetailMindGraph:
 
     def __init__(self):
 
-        self.supervisor = RetailMindSupervisor()
+        self.supervisor = RetailMindSupervisor(analytics=analytics)
         self.analytics_formatter = AnalyticsAssistant
 
         self.forecasting_agent = ForecastingAgent()
         self.inventory_agent = InventoryAgent()
 
         self.rag = RAGPipeline()
-
-        if self.rag.vector_store.get_document_count() == 0:
-            self.rag.ingest_document(
-                "data/knowledge_base/retail_policy.txt"
-            )
-
         self.workflow = self.build_graph()
 
     # -----------------------------------------

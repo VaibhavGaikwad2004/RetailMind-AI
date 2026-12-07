@@ -4,8 +4,8 @@ from src.retailmind.genai.query_router import AnalyticsRouter
 
 class RetailMindSupervisor:
 
-    def __init__(self):
-        self.router = AnalyticsRouter()
+    def __init__(self, analytics=None):
+        self.router = AnalyticsRouter(analytics=analytics)
 
     def route(self, state: dict) -> dict:
         """

@@ -1,129 +1,79 @@
 
+import json
 from pathlib import Path
+
 import pandas as pd
 
 
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 
-DATA_PATH = (
+SNAPSHOT_PATH = (
     PROJECT_ROOT
     / "data"
-    / "processed"
-    / "retail_transactions_deduplicated.parquet"
+    / "deployment"
+    / "analytics_snapshot.json"
 )
 
 
 class RetailAnalytics:
 
     def __init__(self):
-        self.df = pd.read_parquet(DATA_PATH)
 
-        # Remove operational charges, matching the earlier EDA.
-        operational_descriptions = [
-            "MANUAL",
-            "AMAZON FEE",
-            "ADJUST BAD DEBT",
-            "POSTAGE",
-            "DOTCOM POSTAGE",
-            "CARRIAGE",
-            "NEXT DAY CARRIAGE",
-            "BANK CHARGES",
-        ]
+        if not SNAPSHOT_PATH.is_file():
+            raise FileNotFoundError(
+                f"Analytics snapshot not found: {SNAPSHOT_PATH}"
+            )
 
-        self.df = self.df[
-            ~self.df["description"]
-            .str.strip()
-            .str.upper()
-            .isin(operational_descriptions)
-        ].copy()
+        with SNAPSHOT_PATH.open(
+            "r",
+            encoding="utf-8"
+        ) as file:
+            self.data = json.load(file)
 
     def business_overview(self):
-        return {
-            "total_merchandise_sales": float(
-                round(self.df["revenue"].sum(), 2)
-            ),
-            "unique_invoices": int(
-                self.df["invoice_id"].nunique()
-            ),
-            "unique_products": int(
-                self.df["stock_code"].nunique()
-            ),
-            "unique_customers": int(
-                self.df["customer_id"].nunique()
-            ),
-            "countries": int(
-                self.df["country"].nunique()
-            ),
-        }
+
+        return self.data["business_overview"]
 
     def country_performance(self, top_n=10):
-        result = (
-            self.df.groupby("country")
-            .agg(
-                revenue=("revenue", "sum"),
-                orders=("invoice_id", "nunique"),
-                quantity_sold=("quantity", "sum"),
-                customers=("customer_id", "nunique"),
-            )
-            .sort_values("revenue", ascending=False)
-            .head(top_n)
-            .round(2)
+
+        result = pd.DataFrame(
+            self.data["countries"]
         )
 
-        return result
+        return (
+            result
+            .head(top_n)
+            .set_index("country")
+        )
 
     def top_products(self, top_n=10):
-        result = (
-            self.df.groupby(["stock_code", "description"])
-            .agg(
-                revenue=("revenue", "sum"),
-                quantity_sold=("quantity", "sum"),
-                orders=("invoice_id", "nunique"),
-            )
-            .sort_values("revenue", ascending=False)
-            .head(top_n)
-            .round(2)
+
+        result = pd.DataFrame(
+            self.data["top_products"]
         )
 
-        return result
+        return (
+            result
+            .head(top_n)
+            .set_index(["stock_code", "description"])
+        )
 
     def top_customers(self, top_n=10):
-        customer_df = self.df.dropna(
-            subset=["customer_id"]
+
+        result = pd.DataFrame(
+            self.data["top_customers"]
         )
 
-        result = (
-            customer_df.groupby("customer_id")
-            .agg(
-                revenue=("revenue", "sum"),
-                orders=("invoice_id", "nunique"),
-            )
-            .sort_values("revenue", ascending=False)
+        return (
+            result
             .head(top_n)
-            .round(2)
+            .set_index("customer_id")
         )
-
-        return result
 
     def customer_segment_performance(self):
-        segment_path = (
-            PROJECT_ROOT
-            / "data"
-            / "processed"
-            / "customer_segments.parquet"
+
+        result = pd.DataFrame(
+            self.data["customer_segments"]
         )
 
-        segments = pd.read_parquet(segment_path)
-
-        result = (
-            segments.groupby("customer_segment")
-            .agg(
-                customers=("customer_id", "nunique"),
-                revenue=("monetary", "sum"),
-                average_customer_value=("monetary", "mean"),
-            )
-            .sort_values("revenue", ascending=False)
-            .round(2)
-        )
-
-        return result
+        return result.set_index("customer_segment")

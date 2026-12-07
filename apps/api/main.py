@@ -25,8 +25,10 @@ logger = logging.getLogger(__name__)
 async def lifespan(app: FastAPI):
     logger.info("Initializing RetailMind AI services...")
 
-    app.state.retailmind = RetailMindGraph()
     app.state.analytics = RetailAnalytics()
+    app.state.retailmind = RetailMindGraph(
+    analytics=app.state.analytics
+)
 
     logger.info("RetailMind AI services initialized.")
 

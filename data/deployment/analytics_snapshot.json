@@ -1,0 +1,942 @@
+{
+  "business_overview": {
+    "total_merchandise_sales": 19654807.53,
+    "unique_invoices": 39573,
+    "unique_products": 4907,
+    "unique_customers": 5861,
+    "countries": 43
+  },
+  "countries": [
+    {
+      "country": "United Kingdom",
+      "revenue": 16809678.74,
+      "orders": 36217,
+      "quantity_sold": 9176456,
+      "customers": 5336
+    },
+    {
+      "country": "EIRE",
+      "revenue": 625037.53,
+      "orders": 594,
+      "quantity_sold": 336101,
+      "customers": 5
+    },
+    {
+      "country": "Netherlands",
+      "revenue": 549773.41,
+      "orders": 216,
+      "quantity_sold": 383625,
+      "customers": 22
+    },
+    {
+      "country": "Germany",
+      "revenue": 383419.24,
+      "orders": 756,
+      "quantity_sold": 223092,
+      "customers": 107
+    },
+    {
+      "country": "France",
+      "revenue": 311147.02,
+      "orders": 599,
+      "quantity_sold": 270583,
+      "customers": 94
+    },
+    {
+      "country": "Australia",
+      "revenue": 167800.01,
+      "orders": 89,
+      "quantity_sold": 103753,
+      "customers": 15
+    },
+    {
+      "country": "Spain",
+      "revenue": 97994.5,
+      "orders": 147,
+      "quantity_sold": 49999,
+      "customers": 41
+    },
+    {
+      "country": "Switzerland",
+      "revenue": 94024.59,
+      "orders": 85,
+      "quantity_sold": 52612,
+      "customers": 22
+    },
+    {
+      "country": "Sweden",
+      "revenue": 86319.14,
+      "orders": 99,
+      "quantity_sold": 88537,
+      "customers": 19
+    },
+    {
+      "country": "Denmark",
+      "revenue": 67422.69,
+      "orders": 42,
+      "quantity_sold": 237406,
+      "customers": 12
+    },
+    {
+      "country": "Belgium",
+      "revenue": 56993.17,
+      "orders": 143,
+      "quantity_sold": 34347,
+      "customers": 29
+    },
+    {
+      "country": "Portugal",
+      "revenue": 47455.99,
+      "orders": 86,
+      "quantity_sold": 27536,
+      "customers": 24
+    },
+    {
+      "country": "Channel Islands",
+      "revenue": 44030.33,
+      "orders": 54,
+      "quantity_sold": 21389,
+      "customers": 13
+    },
+    {
+      "country": "Japan",
+      "revenue": 43023.91,
+      "orders": 33,
+      "quantity_sold": 31643,
+      "customers": 10
+    },
+    {
+      "country": "Norway",
+      "revenue": 38575.36,
+      "orders": 39,
+      "quantity_sold": 23556,
+      "customers": 12
+    },
+    {
+      "country": "Italy",
+      "revenue": 28977.17,
+      "orders": 60,
+      "quantity_sold": 15236,
+      "customers": 17
+    },
+    {
+      "country": "Finland",
+      "revenue": 25243.34,
+      "orders": 55,
+      "quantity_sold": 14266,
+      "customers": 14
+    },
+    {
+      "country": "Cyprus",
+      "revenue": 24484.26,
+      "orders": 35,
+      "quantity_sold": 10946,
+      "customers": 11
+    },
+    {
+      "country": "Austria",
+      "revenue": 20297.01,
+      "orders": 40,
+      "quantity_sold": 11499,
+      "customers": 13
+    },
+    {
+      "country": "Greece",
+      "revenue": 18711.19,
+      "orders": 18,
+      "quantity_sold": 7716,
+      "customers": 5
+    },
+    {
+      "country": "Hong Kong",
+      "revenue": 13666.45,
+      "orders": 9,
+      "quantity_sold": 7014,
+      "customers": 0
+    },
+    {
+      "country": "Singapore",
+      "revenue": 13158.16,
+      "orders": 8,
+      "quantity_sold": 6987,
+      "customers": 1
+    },
+    {
+      "country": "Israel",
+      "revenue": 11328.81,
+      "orders": 10,
+      "quantity_sold": 5538,
+      "customers": 4
+    },
+    {
+      "country": "Unspecified",
+      "revenue": 10927.16,
+      "orders": 24,
+      "quantity_sold": 6729,
+      "customers": 6
+    },
+    {
+      "country": "United Arab Emirates",
+      "revenue": 10273.23,
+      "orders": 12,
+      "quantity_sold": 7316,
+      "customers": 4
+    },
+    {
+      "country": "Poland",
+      "revenue": 10214.29,
+      "orders": 28,
+      "quantity_sold": 5677,
+      "customers": 6
+    },
+    {
+      "country": "USA",
+      "revenue": 7920.01,
+      "orders": 16,
+      "quantity_sold": 5259,
+      "customers": 8
+    },
+    {
+      "country": "Iceland",
+      "revenue": 4921.53,
+      "orders": 8,
+      "quantity_sold": 2967,
+      "customers": 1
+    },
+    {
+      "country": "Lithuania",
+      "revenue": 4892.68,
+      "orders": 6,
+      "quantity_sold": 2306,
+      "customers": 1
+    },
+    {
+      "country": "Malta",
+      "revenue": 4757.34,
+      "orders": 7,
+      "quantity_sold": 2505,
+      "customers": 2
+    },
+    {
+      "country": "Canada",
+      "revenue": 4332.1,
+      "orders": 7,
+      "quantity_sold": 3656,
+      "customers": 5
+    },
+    {
+      "country": "RSA",
+      "revenue": 3369.03,
+      "orders": 3,
+      "quantity_sold": 1969,
+      "customers": 2
+    },
+    {
+      "country": "Bahrain",
+      "revenue": 3109.79,
+      "orders": 10,
+      "quantity_sold": 1339,
+      "customers": 2
+    },
+    {
+      "country": "Thailand",
+      "revenue": 3070.54,
+      "orders": 2,
+      "quantity_sold": 2552,
+      "customers": 1
+    },
+    {
+      "country": "Lebanon",
+      "revenue": 1905.58,
+      "orders": 2,
+      "quantity_sold": 458,
+      "customers": 1
+    },
+    {
+      "country": "Brazil",
+      "revenue": 1411.87,
+      "orders": 2,
+      "quantity_sold": 545,
+      "customers": 2
+    },
+    {
+      "country": "Bermuda",
+      "revenue": 1253.14,
+      "orders": 1,
+      "quantity_sold": 2798,
+      "customers": 0
+    },
+    {
+      "country": "European Community",
+      "revenue": 1159.25,
+      "orders": 3,
+      "quantity_sold": 490,
+      "customers": 1
+    },
+    {
+      "country": "Korea",
+      "revenue": 1118.51,
+      "orders": 2,
+      "quantity_sold": 700,
+      "customers": 2
+    },
+    {
+      "country": "Czech Republic",
+      "revenue": 786.74,
+      "orders": 2,
+      "quantity_sold": 670,
+      "customers": 1
+    },
+    {
+      "country": "West Indies",
+      "revenue": 536.41,
+      "orders": 1,
+      "quantity_sold": 395,
+      "customers": 1
+    },
+    {
+      "country": "Saudi Arabia",
+      "revenue": 145.92,
+      "orders": 1,
+      "quantity_sold": 80,
+      "customers": 1
+    },
+    {
+      "country": "Nigeria",
+      "revenue": 140.39,
+      "orders": 2,
+      "quantity_sold": 103,
+      "customers": 1
+    }
+  ],
+  "top_products": [
+    {
+      "stock_code": "22423",
+      "description": "REGENCY CAKESTAND 3 TIER",
+      "revenue": 330590.32,
+      "quantity_sold": 26478,
+      "orders": 3918
+    },
+    {
+      "stock_code": "85123A",
+      "description": "WHITE HANGING HEART T-LIGHT HOLDER",
+      "revenue": 257546.2,
+      "quantity_sold": 94142,
+      "orders": 5356
+    },
+    {
+      "stock_code": "23843",
+      "description": "PAPER CRAFT , LITTLE BIRDIE",
+      "revenue": 168469.6,
+      "quantity_sold": 80995,
+      "orders": 1
+    },
+    {
+      "stock_code": "47566",
+      "description": "PARTY BUNTING",
+      "revenue": 148318.28,
+      "quantity_sold": 28200,
+      "orders": 2674
+    },
+    {
+      "stock_code": "85099B",
+      "description": "JUMBO BAG RED RETROSPOT",
+      "revenue": 145961.83,
+      "quantity_sold": 77280,
+      "orders": 3245
+    },
+    {
+      "stock_code": "84879",
+      "description": "ASSORTED COLOUR BIRD ORNAMENT",
+      "revenue": 129324.49,
+      "quantity_sold": 80082,
+      "orders": 2807
+    },
+    {
+      "stock_code": "22086",
+      "description": "PAPER CHAIN KIT 50'S CHRISTMAS ",
+      "revenue": 117760.29,
+      "quantity_sold": 35084,
+      "orders": 2018
+    },
+    {
+      "stock_code": "23166",
+      "description": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "revenue": 81700.92,
+      "quantity_sold": 78033,
+      "orders": 247
+    },
+    {
+      "stock_code": "79321",
+      "description": "CHILLI LIGHTS",
+      "revenue": 80540.88,
+      "quantity_sold": 15841,
+      "orders": 1135
+    },
+    {
+      "stock_code": "84347",
+      "description": "ROTATING SILVER ANGELS T-LIGHT HLDR",
+      "revenue": 71300.4,
+      "quantity_sold": 31409,
+      "orders": 756
+    },
+    {
+      "stock_code": "85099F",
+      "description": "JUMBO BAG STRAWBERRY",
+      "revenue": 67985.77,
+      "quantity_sold": 36860,
+      "orders": 1830
+    },
+    {
+      "stock_code": "23084",
+      "description": "RABBIT NIGHT LIGHT",
+      "revenue": 66870.03,
+      "quantity_sold": 30739,
+      "orders": 994
+    },
+    {
+      "stock_code": "21137",
+      "description": "BLACK RECORD COVER FRAME",
+      "revenue": 65189.29,
+      "quantity_sold": 18739,
+      "orders": 634
+    },
+    {
+      "stock_code": "21931",
+      "description": "JUMBO STORAGE BAG SUKI",
+      "revenue": 61537.55,
+      "quantity_sold": 29182,
+      "orders": 2329
+    },
+    {
+      "stock_code": "21621",
+      "description": "VINTAGE UNION JACK BUNTING",
+      "revenue": 60286.04,
+      "quantity_sold": 6900,
+      "orders": 1292
+    },
+    {
+      "stock_code": "22114",
+      "description": "HOT WATER BOTTLE TEA AND SYMPATHY",
+      "revenue": 59189.14,
+      "quantity_sold": 11677,
+      "orders": 1583
+    },
+    {
+      "stock_code": "85099C",
+      "description": "JUMBO  BAG BAROQUE BLACK WHITE",
+      "revenue": 59057.61,
+      "quantity_sold": 30640,
+      "orders": 1868
+    },
+    {
+      "stock_code": "22910",
+      "description": "PAPER CHAIN KIT VINTAGE CHRISTMAS",
+      "revenue": 58652.7,
+      "quantity_sold": 18634,
+      "orders": 1427
+    },
+    {
+      "stock_code": "22112",
+      "description": "CHOCOLATE HOT WATER BOTTLE",
+      "revenue": 57981.94,
+      "quantity_sold": 11065,
+      "orders": 1721
+    },
+    {
+      "stock_code": "15056N",
+      "description": "EDWARDIAN PARASOL NATURAL",
+      "revenue": 57975.45,
+      "quantity_sold": 11286,
+      "orders": 1033
+    },
+    {
+      "stock_code": "22411",
+      "description": "JUMBO SHOPPER VINTAGE RED PAISLEY",
+      "revenue": 57318.71,
+      "quantity_sold": 27281,
+      "orders": 2192
+    },
+    {
+      "stock_code": "82484",
+      "description": "WOOD BLACK BOARD ANT WHITE FINISH",
+      "revenue": 56745.73,
+      "quantity_sold": 9831,
+      "orders": 1176
+    },
+    {
+      "stock_code": "22470",
+      "description": "HEART OF WICKER LARGE",
+      "revenue": 53506.13,
+      "quantity_sold": 17773,
+      "orders": 1952
+    },
+    {
+      "stock_code": "22178",
+      "description": "VICTORIAN GLASS HANGING T-LIGHT",
+      "revenue": 52382.82,
+      "quantity_sold": 40081,
+      "orders": 1816
+    },
+    {
+      "stock_code": "21733",
+      "description": "RED HANGING HEART T-LIGHT HOLDER",
+      "revenue": 50346.49,
+      "quantity_sold": 17575,
+      "orders": 1760
+    },
+    {
+      "stock_code": "22386",
+      "description": "JUMBO BAG PINK POLKADOT",
+      "revenue": 50081.96,
+      "quantity_sold": 25235,
+      "orders": 1443
+    },
+    {
+      "stock_code": "22111",
+      "description": "SCOTTIE DOG HOT WATER BOTTLE",
+      "revenue": 49771.94,
+      "quantity_sold": 9776,
+      "orders": 1689
+    },
+    {
+      "stock_code": "21929",
+      "description": "JUMBO BAG PINK VINTAGE PAISLEY",
+      "revenue": 49651.99,
+      "quantity_sold": 25608,
+      "orders": 1619
+    },
+    {
+      "stock_code": "22189",
+      "description": "CREAM HEART CARD HOLDER",
+      "revenue": 49300.94,
+      "quantity_sold": 16186,
+      "orders": 1299
+    },
+    {
+      "stock_code": "22469",
+      "description": "HEART OF WICKER SMALL",
+      "revenue": 48935.11,
+      "quantity_sold": 27908,
+      "orders": 2151
+    },
+    {
+      "stock_code": "21843",
+      "description": "RED RETROSPOT CAKE STAND",
+      "revenue": 48564.29,
+      "quantity_sold": 4635,
+      "orders": 1187
+    },
+    {
+      "stock_code": "21731",
+      "description": "RED TOADSTOOL LED NIGHT LIGHT",
+      "revenue": 48315.84,
+      "quantity_sold": 28910,
+      "orders": 1537
+    },
+    {
+      "stock_code": "22457",
+      "description": "NATURAL SLATE HEART CHALKBOARD ",
+      "revenue": 47288.23,
+      "quantity_sold": 15373,
+      "orders": 2046
+    },
+    {
+      "stock_code": "15056BL",
+      "description": "EDWARDIAN PARASOL BLACK",
+      "revenue": 47267.45,
+      "quantity_sold": 9504,
+      "orders": 857
+    },
+    {
+      "stock_code": "21232",
+      "description": "STRAWBERRY CERAMIC TRINKET BOX",
+      "revenue": 47169.35,
+      "quantity_sold": 36628,
+      "orders": 2310
+    },
+    {
+      "stock_code": "21754",
+      "description": "HOME BUILDING BLOCK WORD",
+      "revenue": 46516.99,
+      "quantity_sold": 7595,
+      "orders": 2066
+    },
+    {
+      "stock_code": "21181",
+      "description": "PLEASE ONE PERSON METAL SIGN",
+      "revenue": 46249.07,
+      "quantity_sold": 22865,
+      "orders": 1632
+    },
+    {
+      "stock_code": "22138",
+      "description": "BAKING SET 9 PIECE RETROSPOT ",
+      "revenue": 45882.01,
+      "quantity_sold": 9366,
+      "orders": 1914
+    },
+    {
+      "stock_code": "20727",
+      "description": "LUNCH BAG  BLACK SKULL.",
+      "revenue": 45655.27,
+      "quantity_sold": 26678,
+      "orders": 2351
+    },
+    {
+      "stock_code": "21623",
+      "description": "VINTAGE UNION JACK MEMOBOARD",
+      "revenue": 45402.18,
+      "quantity_sold": 6165,
+      "orders": 530
+    },
+    {
+      "stock_code": "22326",
+      "description": "ROUND SNACK BOXES SET OF4 WOODLAND ",
+      "revenue": 44063.04,
+      "quantity_sold": 15380,
+      "orders": 1388
+    },
+    {
+      "stock_code": "84078A",
+      "description": "SET/4 WHITE RETRO STORAGE CUBES ",
+      "revenue": 43844.96,
+      "quantity_sold": 1128,
+      "orders": 328
+    },
+    {
+      "stock_code": "82494L",
+      "description": "WOODEN FRAME ANTIQUE WHITE ",
+      "revenue": 43811.16,
+      "quantity_sold": 15301,
+      "orders": 1973
+    },
+    {
+      "stock_code": "84029E",
+      "description": "RED WOOLLY HOTTIE WHITE HEART.",
+      "revenue": 42994.24,
+      "quantity_sold": 10628,
+      "orders": 1145
+    },
+    {
+      "stock_code": "22197",
+      "description": "SMALL POPCORN HOLDER",
+      "revenue": 42699.89,
+      "quantity_sold": 48561,
+      "orders": 1407
+    },
+    {
+      "stock_code": "21915",
+      "description": "RED  HARMONICA IN BOX ",
+      "revenue": 42664.54,
+      "quantity_sold": 36289,
+      "orders": 1025
+    },
+    {
+      "stock_code": "21175",
+      "description": "GIN + TONIC DIET METAL SIGN",
+      "revenue": 42613.98,
+      "quantity_sold": 20178,
+      "orders": 1609
+    },
+    {
+      "stock_code": "23298",
+      "description": "SPOTTY BUNTING",
+      "revenue": 42513.48,
+      "quantity_sold": 8320,
+      "orders": 1140
+    },
+    {
+      "stock_code": "20728",
+      "description": "LUNCH BAG CARS BLUE",
+      "revenue": 42270.3,
+      "quantity_sold": 24596,
+      "orders": 2067
+    },
+    {
+      "stock_code": "48138",
+      "description": "DOORMAT UNION FLAG",
+      "revenue": 42239.5,
+      "quantity_sold": 6302,
+      "orders": 991
+    }
+  ],
+  "top_customers": [
+    {
+      "customer_id": 18102,
+      "revenue": 580987.04,
+      "orders": 145
+    },
+    {
+      "customer_id": 14646,
+      "revenue": 526751.52,
+      "orders": 145
+    },
+    {
+      "customer_id": 14156,
+      "revenue": 303609.17,
+      "orders": 150
+    },
+    {
+      "customer_id": 14911,
+      "revenue": 272801.15,
+      "orders": 376
+    },
+    {
+      "customer_id": 17450,
+      "revenue": 244784.25,
+      "orders": 51
+    },
+    {
+      "customer_id": 13694,
+      "revenue": 195640.69,
+      "orders": 143
+    },
+    {
+      "customer_id": 17511,
+      "revenue": 172132.87,
+      "orders": 60
+    },
+    {
+      "customer_id": 16446,
+      "revenue": 168472.5,
+      "orders": 2
+    },
+    {
+      "customer_id": 16684,
+      "revenue": 147142.77,
+      "orders": 55
+    },
+    {
+      "customer_id": 12415,
+      "revenue": 144033.37,
+      "orders": 24
+    },
+    {
+      "customer_id": 15061,
+      "revenue": 126387.57,
+      "orders": 127
+    },
+    {
+      "customer_id": 15311,
+      "revenue": 114671.42,
+      "orders": 207
+    },
+    {
+      "customer_id": 13089,
+      "revenue": 113416.91,
+      "orders": 203
+    },
+    {
+      "customer_id": 16029,
+      "revenue": 109620.87,
+      "orders": 106
+    },
+    {
+      "customer_id": 17949,
+      "revenue": 107833.48,
+      "orders": 116
+    },
+    {
+      "customer_id": 12931,
+      "revenue": 92347.34,
+      "orders": 57
+    },
+    {
+      "customer_id": 14298,
+      "revenue": 91194.49,
+      "orders": 82
+    },
+    {
+      "customer_id": 15769,
+      "revenue": 88612.52,
+      "orders": 46
+    },
+    {
+      "customer_id": 12346,
+      "revenue": 77556.46,
+      "orders": 12
+    },
+    {
+      "customer_id": 13798,
+      "revenue": 75428.87,
+      "orders": 110
+    },
+    {
+      "customer_id": 15838,
+      "revenue": 73205.5,
+      "orders": 34
+    },
+    {
+      "customer_id": 17841,
+      "revenue": 68519.95,
+      "orders": 211
+    },
+    {
+      "customer_id": 16754,
+      "revenue": 65500.07,
+      "orders": 29
+    },
+    {
+      "customer_id": 14088,
+      "revenue": 64036.8,
+      "orders": 16
+    },
+    {
+      "customer_id": 16422,
+      "revenue": 61920.87,
+      "orders": 109
+    },
+    {
+      "customer_id": 17389,
+      "revenue": 57215.33,
+      "orders": 61
+    },
+    {
+      "customer_id": 13081,
+      "revenue": 56838.37,
+      "orders": 28
+    },
+    {
+      "customer_id": 16013,
+      "revenue": 56078.44,
+      "orders": 84
+    },
+    {
+      "customer_id": 14680,
+      "revenue": 55673.5,
+      "orders": 58
+    },
+    {
+      "customer_id": 13093,
+      "revenue": 54144.25,
+      "orders": 55
+    },
+    {
+      "customer_id": 14096,
+      "revenue": 53258.43,
+      "orders": 17
+    },
+    {
+      "customer_id": 17850,
+      "revenue": 51208.87,
+      "orders": 155
+    },
+    {
+      "customer_id": 13408,
+      "revenue": 50174.78,
+      "orders": 106
+    },
+    {
+      "customer_id": 13777,
+      "revenue": 49638.26,
+      "orders": 61
+    },
+    {
+      "customer_id": 12748,
+      "revenue": 49564.28,
+      "orders": 323
+    },
+    {
+      "customer_id": 17404,
+      "revenue": 47638.12,
+      "orders": 21
+    },
+    {
+      "customer_id": 13881,
+      "revenue": 45179.1,
+      "orders": 43
+    },
+    {
+      "customer_id": 15749,
+      "revenue": 44534.3,
+      "orders": 3
+    },
+    {
+      "customer_id": 16705,
+      "revenue": 43515.05,
+      "orders": 42
+    },
+    {
+      "customer_id": 15098,
+      "revenue": 39916.5,
+      "orders": 3
+    },
+    {
+      "customer_id": 15039,
+      "revenue": 39141.48,
+      "orders": 93
+    },
+    {
+      "customer_id": 14031,
+      "revenue": 39019.51,
+      "orders": 44
+    },
+    {
+      "customer_id": 17675,
+      "revenue": 37627.48,
+      "orders": 70
+    },
+    {
+      "customer_id": 17381,
+      "revenue": 36398.65,
+      "orders": 38
+    },
+    {
+      "customer_id": 12921,
+      "revenue": 35233.24,
+      "orders": 74
+    },
+    {
+      "customer_id": 12471,
+      "revenue": 35140.99,
+      "orders": 72
+    },
+    {
+      "customer_id": 17677,
+      "revenue": 35058.46,
+      "orders": 54
+    },
+    {
+      "customer_id": 13902,
+      "revenue": 34023.26,
+      "orders": 5
+    },
+    {
+      "customer_id": 13767,
+      "revenue": 33903.57,
+      "orders": 73
+    },
+    {
+      "customer_id": 16210,
+      "revenue": 33730.97,
+      "orders": 33
+    }
+  ],
+  "customer_segments": [
+    {
+      "customer_segment": "High-Value Loyal Customers",
+      "customers": 1191,
+      "revenue": 12624747.58,
+      "average_customer_value": 10600.12
+    },
+    {
+      "customer_segment": "At-Risk Valuable Customers",
+      "customers": 1456,
+      "revenue": 2782510.24,
+      "average_customer_value": 1911.06
+    },
+    {
+      "customer_segment": "Recent Developing Customers",
+      "customers": 1249,
+      "revenue": 1047913.68,
+      "average_customer_value": 839.0
+    },
+    {
+      "customer_segment": "Inactive Low-Value Customers",
+      "customers": 1965,
+      "revenue": 617104.7,
+      "average_customer_value": 314.05
+    }
+  ]
+}
