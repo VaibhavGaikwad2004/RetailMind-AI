@@ -1,0 +1,52 @@
+
+RETAILMIND AI - BUSINESS KNOWLEDGE BASE
+
+CUSTOMER MANAGEMENT
+
+High-Value Loyal Customers are customers with strong
+historical purchase frequency and monetary value.
+
+At-Risk Valuable Customers have previously generated
+significant sales but have not purchased recently.
+
+Recent Developing Customers are relatively recent
+or growing customers with potential for future value.
+
+Inactive Low-Value Customers have low historical
+purchase value and long periods without purchases.
+
+INVENTORY MANAGEMENT
+
+Inventory replenishment recommendations use forecast
+demand, supplier lead time, safety stock, and current
+simulated inventory.
+
+Estimated stock coverage in days is calculated by
+dividing current stock by forecast average daily demand.
+
+Critical inventory risk indicates that estimated stock
+coverage is below supplier lead time.
+
+Safety stock is an additional buffer used in calculating
+replenishment requirements.
+
+All inventory quantities, supplier lead times, and costs
+in the RetailMind demonstration are synthetic.
+
+FORECASTING
+
+RetailMind uses historical product demand to evaluate
+ARIMA, SARIMA, and baseline forecasting models.
+
+Forecast validation uses chronological rolling-origin
+evaluation and WAPE, MAE, and RMSE metrics.
+
+BUSINESS DATA LIMITATIONS
+
+The Online Retail II dataset contains historical
+transactions from 2009 to 2011.
+
+Merchandise sales value must not be interpreted as profit.
+
+Historical forecasts must not be represented as
+live demand predictions.

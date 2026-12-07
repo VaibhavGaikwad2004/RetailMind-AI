@@ -1,0 +1,86 @@
+{
+    "raw_data": {
+        "total_rows": 1067371,
+        "total_columns": 8,
+        "columns": [
+            "invoice_id",
+            "stock_code",
+            "description",
+            "quantity",
+            "invoice_datetime",
+            "unit_price",
+            "customer_id",
+            "country"
+        ],
+        "missing_values": {
+            "invoice_id": 0,
+            "stock_code": 0,
+            "description": 4382,
+            "quantity": 0,
+            "invoice_datetime": 0,
+            "unit_price": 0,
+            "customer_id": 243007,
+            "country": 0
+        },
+        "duplicate_rows": 34335,
+        "cancelled_invoices": 19494,
+        "non_positive_quantity": 22950,
+        "non_positive_price": 6207,
+        "invalid_dates": 0,
+        "unique_products": 5305,
+        "unique_customers": 5942,
+        "unique_countries": 43,
+        "date_range": {
+            "start": "2009-12-01 07:45:00",
+            "end": "2011-12-09 12:50:00"
+        }
+    },
+    "cleaned_data": {
+        "total_rows": 1041670,
+        "total_columns": 13,
+        "columns": [
+            "invoice_id",
+            "stock_code",
+            "description",
+            "quantity",
+            "invoice_datetime",
+            "unit_price",
+            "customer_id",
+            "country",
+            "revenue",
+            "year",
+            "month",
+            "day",
+            "day_of_week"
+        ],
+        "missing_values": {
+            "invoice_id": 0,
+            "stock_code": 0,
+            "description": 0,
+            "quantity": 0,
+            "invoice_datetime": 0,
+            "unit_price": 0,
+            "customer_id": 236121,
+            "country": 0,
+            "revenue": 0,
+            "year": 0,
+            "month": 0,
+            "day": 0,
+            "day_of_week": 0
+        },
+        "duplicate_rows": 33757,
+        "cancelled_invoices": 0,
+        "non_positive_quantity": 0,
+        "non_positive_price": 0,
+        "invalid_dates": 0,
+        "unique_products": 4916,
+        "unique_customers": 5878,
+        "unique_countries": 43,
+        "date_range": {
+            "start": "2009-12-01 07:45:00",
+            "end": "2011-12-09 12:50:00"
+        },
+        "total_revenue_gbp": 20972594.57,
+        "average_transaction_line_revenue_gbp": 20.13
+    }
+}
