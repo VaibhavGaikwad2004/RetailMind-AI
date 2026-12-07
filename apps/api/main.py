@@ -27,8 +27,8 @@ async def lifespan(app: FastAPI):
 
     app.state.analytics = RetailAnalytics()
     app.state.retailmind = RetailMindGraph(
-    analytics=app.state.analytics
-)
+        analytics=app.state.analytics
+    )
 
     logger.info("RetailMind AI services initialized.")
 
@@ -43,10 +43,12 @@ app = FastAPI(
 )
 
 
-# Configure allowed frontend origins through environment variables.
+# Configure allowed frontend origins.
 cors_origins = os.getenv(
     "CORS_ORIGINS",
-    "http://localhost:5173,http://127.0.0.1:5173",
+    "http://localhost:5173,"
+    "http://127.0.0.1:5173,"
+    "https://retail-mind-ai-eight.vercel.app",
 )
 
 allowed_origins = [
